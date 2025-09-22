@@ -1,0 +1,36 @@
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+
+# IDE / Project files
+.vscode/
+.idea/
+*.iml
+
+# Archives / Downloads
+*.zip
+*.tgz
+*.tar.gz
+*.gz
+
+# Logs
+logs/
+*.log
+*.log.*
+
+
+# Kafka data directories (RAFT/KRaft logs, broker logs)
+*-logs/
+data/
+
+# 카프카 파일
+kafka_2.13-4.1.0
+# Kafka distribution logs
+kafka_2.13-4.1.0/logs/
+
+# Local overrides (if you create env-specific copies)
+kafka_2.13-4.1.0/config/*.properties.local
+
